@@ -1,0 +1,1 @@
+html,body,#app{margin:0;width:100%;height:100%;overflow:hidden;background:#050716;color:#dff;font-family:Inter,system-ui,sans-serif;touch-action:none}canvas{display:block}.upload{position:absolute;right:14px;bottom:14px;z-index:5;color:#9ff;background:#071126cc;border:1px solid #1ff8;padding:8px;border-radius:10px;font-size:12px}.upload input{max-width:170px}
